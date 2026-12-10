@@ -59,7 +59,7 @@ Hi 👋, I'm Natnael Deribe
 
 
 ### 📫 Connect With Me
-🌐 **portfolio** (https://natnaelderibe.vercel.app/)
+🌐 **portfolio** https://natnaelderibe.vercel.app/
 🌐 **LinkedIn:** [linkedin.com/in/natnael-deribe](https://www.linkedin.com/in/natnael-deribe/)  
 📍 **Location:** Addis Ababa, Ethiopia  
 📧 **Email:** natink4825@gmail.com
