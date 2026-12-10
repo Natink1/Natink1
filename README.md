@@ -27,7 +27,7 @@ Hi 👋, I'm Natnael Deribe
 
 ### 🛠 Languages & Tools
 
-#### 📂 Backend & Databases'
+#### 📂 Backend & Databases
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -57,11 +57,9 @@ Hi 👋, I'm Natnael Deribe
 
 ---
 
-
 ### 📫 Connect With Me
-🌐 **portfolio** https://natnaelderibe.vercel.app/
+🌐 **Portfolio:** [natnaelderibe.vercel.app](https://natnaelderibe.vercel.app/)  
 🌐 **LinkedIn:** [linkedin.com/in/natnael-deribe](https://www.linkedin.com/in/natnael-deribe/)  
 📍 **Location:** Addis Ababa, Ethiopia  
-📧 **Email:** natink4825@gmail.com
-
-](https://t.me/Natink48)
+📧 **Email:** natink4825@gmail.com  
+💬 **Telegram:** [@Natink48](https://t.me/Natink48)
